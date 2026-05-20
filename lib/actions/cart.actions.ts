@@ -9,6 +9,8 @@ import { cartItemSchema, insertCartSchema } from '../validators';
 import { revalidatePath } from 'next/cache';
 import { Prisma } from '@prisma/client';
 
+const hasDatabaseUrl = Boolean(process.env.DATABASE_URL);
+
 // Calculate cart prices
 const calcPrice = (items: CartItem[]) => {
   const itemsPrice = round2(
@@ -121,6 +123,8 @@ export async function addItemToCart(data: CartItem) {
 }
 
 export async function getMyCart() {
+  if (!hasDatabaseUrl) return undefined;
+
   // Check for cart cookie
   const sessionCartId = (await cookies()).get('sessionCartId')?.value;
   if (!sessionCartId) return undefined;

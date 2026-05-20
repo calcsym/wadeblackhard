@@ -6,7 +6,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: {
-    template: `%s | ShowCart`,
+    template: `%s | FashionID`,
     default: APP_NAME,
   },
   description: APP_DESCRIPTION,
