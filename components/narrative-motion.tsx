@@ -71,6 +71,7 @@ const NarrativeMotion = ({
       const parallaxItems = scroller.querySelectorAll<HTMLElement>(
         '[data-parallax]'
       );
+      const viewportMidpoint = scroller.scrollTop + scroller.clientHeight / 2;
 
       sections.forEach((section) => {
         const distanceFromViewport = Math.abs(
@@ -81,6 +82,28 @@ const NarrativeMotion = ({
           section.setAttribute('data-visible', 'true');
         }
       });
+
+      scroller
+        .querySelectorAll<HTMLVideoElement>('video[data-play-when-visible]')
+        .forEach((video) => {
+          const section = video.closest<HTMLElement>('.narrative-section');
+          if (!section) return;
+
+          const sectionStart = section.offsetTop;
+          const sectionEnd = sectionStart + section.offsetHeight;
+          const isActive =
+            viewportMidpoint >= sectionStart && viewportMidpoint <= sectionEnd;
+
+          if (isActive) {
+            if (!video.dataset.started) {
+              video.currentTime = 0;
+              video.dataset.started = 'true';
+            }
+            video.play().catch(() => undefined);
+          } else {
+            video.pause();
+          }
+        });
 
       parallaxItems.forEach((item) => {
         const bounds = item.getBoundingClientRect();

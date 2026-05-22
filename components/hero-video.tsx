@@ -3,8 +3,13 @@
 import Image from 'next/image';
 import { useState } from 'react';
 
-const HeroVideo = () => {
+const HeroVideo = ({ onEnded }: { onEnded?: () => void }) => {
   const [hasEnded, setHasEnded] = useState(false);
+
+  const handleEnded = () => {
+    setHasEnded(true);
+    onEnded?.();
+  };
 
   return (
     <>
@@ -24,11 +29,11 @@ const HeroVideo = () => {
         autoPlay
         muted
         playsInline
-        preload='metadata'
+        preload='auto'
         data-parallax='20'
-        onEnded={() => setHasEnded(true)}
+        onEnded={handleEnded}
         className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
-          hasEnded ? 'opacity-0' : 'opacity-80'
+          hasEnded ? 'opacity-0' : 'opacity-100'
         }`}
       >
         <source src='/videos/cool-water.m4v' type='video/mp4' />
