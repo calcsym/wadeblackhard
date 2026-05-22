@@ -110,3 +110,30 @@ html.dark .upload-field .text-white {
 .upload-field .text-white {
   color: #000 !important;
 }
+
+.narrative-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 900ms ease,
+    transform 1100ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.narrative-section[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.narrative-section [data-parallax] {
+  will-change: transform;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .narrative-section,
+  .narrative-section [data-parallax] {
+    opacity: 1;
+    transform: none !important;
+    transition: none;
+  }
+}

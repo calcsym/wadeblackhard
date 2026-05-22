@@ -7,13 +7,15 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from '@/components/ui/drawer';
-import { getAllCategories } from '@/lib/actions/product.actions';
 import { MenuIcon } from 'lucide-react';
 import Link from 'next/link';
 
-const CategoryDrawer = async () => {
-  const categories = await getAllCategories();
+const categories = [
+  { label: 'Men', href: '/search?category=Men' },
+  { label: 'Women', href: '/search?category=Women' },
+];
 
+const CategoryDrawer = () => {
   return (
     <Drawer direction='left'>
       <DrawerTrigger asChild>
@@ -29,13 +31,11 @@ const CategoryDrawer = async () => {
               <Button
                 variant='ghost'
                 className='w-full justify-start'
-                key={x.category}
+                key={x.label}
                 asChild
               >
                 <DrawerClose asChild>
-                  <Link href={`/search?category=${x.category}`}>
-                    {x.category} ({x._count})
-                  </Link>
+                  <Link href={x.href}>{x.label}</Link>
                 </DrawerClose>
               </Button>
             ))}
