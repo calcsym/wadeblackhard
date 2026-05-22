@@ -271,51 +271,7 @@ const Homepage = () => {
                 <p>You are not alone.</p>
               </div>
               <a
-                href='#nyfw'
-                className='mt-10 inline-block border-b border-white pb-1 text-xs font-semibold uppercase tracking-[0.3em] text-white transition-opacity hover:opacity-60'
-              >
-                See More
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <section
-          id='nyfw'
-          className='narrative-section relative min-h-[calc(100vh-8rem)] snap-start overflow-hidden bg-black text-white'
-        >
-          <Image
-            src='/images/spring-2026-nyfw.png'
-            alt='Spring 2026 NYFW editorial runway'
-            fill
-            data-parallax='30'
-            className='object-cover opacity-88 grayscale'
-            sizes='100vw'
-          />
-          <div className='absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.82),rgba(0,0,0,0.18),rgba(0,0,0,0.72))]' />
-
-          <div className='relative z-10 flex min-h-[calc(100vh-8rem)] flex-col justify-between px-6 py-8 md:px-12 lg:px-20'>
-            <div className='flex items-center justify-between text-[0.68rem] font-semibold uppercase tracking-[0.42em] text-white/66'>
-              <span>Spring 2026 NYFW</span>
-              <span>05</span>
-            </div>
-
-            <div className='max-w-5xl'>
-              <p className='mb-6 text-sm uppercase tracking-[0.36em] text-white/58'>
-                Runway chapter
-              </p>
-              <h2 className='text-6xl font-black uppercase leading-[0.86] md:text-8xl lg:text-9xl'>
-                Spring
-                <br />
-                2026
-                <br />
-                NYFW
-              </h2>
-              <p className='mt-8 max-w-xl text-xl leading-tight text-white/78 md:text-3xl'>
-                A runway fragment for the next identity reveal.
-              </p>
-              <a
-                href='#nyfw'
+                href='#walk'
                 className='mt-10 inline-block border-b border-white pb-1 text-xs font-semibold uppercase tracking-[0.3em] text-white transition-opacity hover:opacity-60'
               >
                 See More
@@ -344,27 +300,28 @@ const Homepage = () => {
 
           <div className='relative z-10 flex min-h-[calc(100vh-8rem)] flex-col justify-between px-6 py-8 md:px-12 lg:px-20'>
             <div className='flex items-center justify-between text-[0.68rem] font-semibold uppercase tracking-[0.42em] text-white/66'>
-              <span>Walk Film</span>
-              <span>06</span>
+              <span>Spring 2026 NYFW</span>
+              <span>05</span>
             </div>
 
-            <div className='max-w-5xl'>
-              <p className='mb-6 text-sm uppercase tracking-[0.36em] text-white/58'>
-                Moving look
-              </p>
+            <div className='grid gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-end'>
               <h2 className='text-6xl font-black uppercase leading-[0.86] md:text-8xl lg:text-9xl'>
-                The walk
+                Spring
                 <br />
-                becomes
+                2026
                 <br />
-                the cut
+                NYFW
               </h2>
-              <p className='mt-8 max-w-xl text-xl leading-tight text-white/78 md:text-3xl'>
-                A film fragment for silhouette, pacing, and presence.
+              <p className='max-w-md text-3xl font-black uppercase leading-[0.92] text-white/82 md:text-5xl'>
+                Purpose
+                <br />
+                walks
+                <br />
+                forward
               </p>
               <a
                 href='#services'
-                className='mt-10 inline-block border-b border-white pb-1 text-xs font-semibold uppercase tracking-[0.3em] text-white transition-opacity hover:opacity-60'
+                className='w-fit border-b border-white pb-1 text-xs font-semibold uppercase tracking-[0.3em] text-white transition-opacity hover:opacity-60 lg:col-span-2'
               >
                 See More
               </a>
@@ -476,8 +433,6 @@ const Homepage = () => {
                 <li>My Account</li>
                 <li>Returns</li>
                 <li>FAQ</li>
-                <li>Care & Services</li>
-                <li>E-gift Card</li>
               </ul>
             </div>
 
@@ -495,16 +450,13 @@ const Homepage = () => {
 
             <div>
               <h3 className='text-sm font-black uppercase tracking-[0.24em]'>
-                The House of FashionID
+                The House of Wade BlackHard
               </h3>
               <ul className='mt-5 space-y-3 text-stone-500'>
                 <li>Careers</li>
                 <li>Legal</li>
                 <li>Privacy</li>
-                <li>Accessibility</li>
-                <li>Transparency in Coverage</li>
                 <li>Sustainability Statement</li>
-                <li>Consumer Health Data Privacy Notice</li>
               </ul>
             </div>
           </div>
