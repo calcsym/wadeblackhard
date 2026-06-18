@@ -75,7 +75,7 @@ const Homepage = () => {
         >
           <Image
             src='/images/banner-1.jpg'
-            alt='FashionID movement imagery'
+            alt='Wade BlackHard movement imagery'
             fill
             data-parallax='32'
             className='object-cover opacity-82 grayscale'
@@ -230,7 +230,7 @@ const Homepage = () => {
         >
           <Image
             src='/images/sample-products/p3-2.jpg'
-            alt='FashionID final editorial frame'
+            alt='Wade BlackHard final editorial frame'
             fill
             data-parallax='28'
             className='object-cover opacity-72'
@@ -339,12 +339,12 @@ const Homepage = () => {
                 Contact an Advisor
               </h3>
               <p className='mt-5 max-w-lg text-lg leading-snug text-stone-500'>
-                FashionID advisors are available to answer questions about
+                Wade BlackHard advisors are available to answer questions about
                 appointments, styling, and editorial previews.
               </p>
               <p className='mt-10 max-w-lg text-lg leading-snug text-stone-500'>
                 Please{' '}
-                <a className='border-b border-stone-500 text-stone-700' href='mailto:hello@fashionid.example'>
+                <a className='border-b border-stone-500 text-stone-700' href='mailto:hello@wadeblackhard.example'>
                   email us
                 </a>
                 , call{' '}
@@ -355,7 +355,7 @@ const Homepage = () => {
                 <a className='border-b border-stone-500 text-stone-700' href='#services'>
                   live chat
                 </a>{' '}
-                with a FashionID Advisor.
+                with a Wade BlackHard Advisor.
               </p>
             </div>
 
@@ -364,7 +364,7 @@ const Homepage = () => {
                 Find a Store
               </h3>
               <p className='mt-5 text-lg leading-snug text-stone-500'>
-                Enter a location to find the closest FashionID studio.
+                Enter a location to find the closest Wade BlackHard studio.
               </p>
               <div className='mt-14 flex items-center border-b border-stone-300 pb-3'>
                 <input
@@ -393,7 +393,7 @@ const Homepage = () => {
                 Newsletter
               </h3>
               <p className='mt-5 text-lg leading-snug text-stone-500'>
-                Subscribe to receive the latest news from FashionID.
+                Subscribe to receive the latest news from Wade BlackHard.
               </p>
               <a
                 href='#services'
